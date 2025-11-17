@@ -8,6 +8,7 @@ addBtn.addEventListener("click", () => {
   }
   const newElem = inputMenu.value;
   createTask(newElem);
+  loadTask();
 });
 async function loadTask() {
   try {
