@@ -3,7 +3,7 @@ const addBtn = document.querySelector(".addBtn");
 const toDoList = document.querySelector(".toDoList");
 
 addBtn.addEventListener("click", () => {
-  if (!inputMenu.value) {
+  if (!inputMenu.value.trim()) {
     return;
   }
   const newElem = inputMenu.value;
