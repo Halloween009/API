@@ -9,7 +9,6 @@ addBtn.addEventListener("click", () => {
   const newElem = inputMenu.value;
   createTask(newElem);
 });
-
 async function loadTask() {
   try {
     const response = await fetch("http://localhost:3000/tasks");
